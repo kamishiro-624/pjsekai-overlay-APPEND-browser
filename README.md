@@ -1,3 +1,8 @@
+# Local Hosting
+cd to the repository root and run this command to deploy the local server
+`python3 -m http.server`
+<hr>
+
 <p align="center">
   <a href="#pjsekai-overlay-append--forked-pjsekai-style-video-creation-tool"><strong>English Section</strong></a> | <a href="#pjsekai-overlay-append--フォークプロセカ風動画作成補助ツール"><strong>日本語セクション</strong></a>
 </p>
