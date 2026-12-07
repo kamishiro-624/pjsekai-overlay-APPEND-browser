@@ -1,6 +1,13 @@
 # Local Hosting
-cd to the repository root and run this command to deploy the local server
-`python3 -m http.server`
+The local app requires Python 3.8+ and FFmpeg (`ffmpeg` and `ffprobe` must be on your `PATH`) for video exports. On Ubuntu or Debian, install FFmpeg with:
+`sudo apt update && sudo apt install ffmpeg`
+
+For macOS or Windows, follow the [FFmpeg installation instructions](https://ffmpeg.org/download.html). Restart the local server after installing FFmpeg.
+
+From the repository root, start the local web app:
+`python3 overlay_effects.py`
+
+Open `http://127.0.0.1:8765/hud` for the HUD overlay renderer. The root URL (`http://127.0.0.1:8765/`) opens the end-of-chart effects page.
 <hr>
 
 <p align="center">
